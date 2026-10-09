@@ -6,3 +6,33 @@
 }
 
 /* === your rules === */
+h1{
+
+    padding: 2rem;
+    border-top: 0.25rem solid black;
+    border-left: 0.25rem solid black ;
+    border-right: 0.25rem solid black;
+    
+    background-color: #ffd500;
+    width: 15rem;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: -0.25rem 0.25rem black;
+}
+
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3rem;
+    padding: 2rem;
+    width: 35rem;
+    border: 0.25rem solid black;
+    background-color: white;
+
+    box-shadow: 0.25rem 0.25rem black,-0.25rem 0.25rem black;
+
+
+}
+body{
+    background-color: #ff816f;
+    padding: 5rem;
+    
+}

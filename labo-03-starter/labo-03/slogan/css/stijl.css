@@ -4,5 +4,50 @@
 :root {
 
 }
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0 auto;
+}
+
+
 
 /* === your rules === */
+h2{
+    margin: 0 auto;
+    margin-top:12vh ;
+    text-align: center; 
+    font-size: 3rem; 
+    margin-bottom: 1.5rem;
+    max-width: 28rem;
+    
+    
+    
+    
+}
+span{
+    border-bottom: 0.60rem solid #fccc00;
+    border-radius: 50%;
+    
+}
+
+p{
+    line-height: 1.6;
+    max-width: 28rem;
+    margin: 0 auto;
+    margin-bottom: 2rem;
+}
+
+a{
+    
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    display: inline-block;
+    width: max-content;
+    border: 0.70rem solid black;
+    border-radius: 1rem;
+    margin: 0 auto;
+    
+}
+
