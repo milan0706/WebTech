@@ -6,3 +6,47 @@
 }
 
 /* === your rules === */
+main{
+    
+    height: 90vh;
+    width: 90vh;
+    
+    border: 0.75rem solid black;
+    margin: 5vh auto;
+    
+    background-color: #ec4b03;
+   
+    
+       
+}
+
+html{
+    background-color: white;
+}
+
+div {
+    height: 70%;
+    width: 70%;
+    margin: 15%;
+    text-align: center;
+    background-color: #b99ec1;
+    border: 0.75rem solid black;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+h1{
+    width: 90%;
+    height: 90%;
+    border: 0.75rem solid black;
+    margin: -7%;
+    text-align: center;
+    background-color: #f9b700 ;
+    padding-top: 17rem;
+    font-size: 6rem;
+    font-family: Georgia, 'Times New Roman', Times, serif ;
+}
+
+
+
+
