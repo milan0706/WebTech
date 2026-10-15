@@ -1,0 +1,63 @@
+/* stijl.css - labo 4, mondriaan (reset.css is linked before this file) */
+
+/* === tokens === */
+:root {
+
+}
+
+
+/* === your rules === */
+main{
+    display: grid;
+    height: 70vh;
+    width: 70vh;
+    background-color:#2554ab ;
+    gap: 2vh;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    padding: 2vh;
+    margin: auto;
+    margin-top: 15vh;
+    
+
+}
+.lila{
+    grid-column: 1/4;
+    grid-row: 1;
+    background-color:#a090af ;
+}
+
+
+
+.bruin {
+    grid-column: 4 / 5;
+    grid-row: 1;
+    background-color: #a16122;
+}
+
+.geel{
+    grid-column: 1/2;
+    grid-row: 2;
+    background-color:#e7c948 ;
+}
+
+.marine{
+    grid-column: 4/5;
+    grid-row: 2;
+    background-color: #13234e;
+}
+
+.olijf{
+    grid-column: 1/4;
+    grid-row: 3;
+    background-color:#ae9310 ;
+}
+
+.rood{
+    grid-column: 4/5;
+    grid-row: 3;
+    background-color:#cd2424 ;
+}
+
+
+

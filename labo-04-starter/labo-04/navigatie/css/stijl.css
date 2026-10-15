@@ -1,0 +1,39 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f3a2e ;
+    padding: 1rem 2rem;
+    
+}
+
+ul{
+    display: flex;
+    gap: 0.5rem;
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+
+}
+
+.logo{
+
+    color: #e6b53c  ;
+}
+
+li a{
+    color: white;
+    padding: 0.75rem 1rem;
+}
+
+.actief, li a:hover {
+    background-color:  #e6b53c ;
+    border-radius: 0.5rem;
+   
+}
