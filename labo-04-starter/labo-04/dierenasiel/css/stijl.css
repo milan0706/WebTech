@@ -6,3 +6,132 @@
 }
 
 /* === your rules === */
+body{
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    background-color: #f7f4ec;
+    min-height: 100vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.6;
+}
+
+
+h1, h2{
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+
+main{
+    margin: 2vh 10vw;
+    max-width: 60rem; 
+    padding: 2rem;    
+    margin: 0 auto;   
+    width: 100%;
+}
+
+
+
+.kaarten{
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    padding: 0rem;
+    list-style: none;
+    gap: 1.5rem;
+    
+}
+
+
+.uitgelicht{
+   
+    grid-column: 1/3;
+     
+}
+
+
+
+.kaart{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    max-width: 60rem;
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem; 
+    box-shadow: 0 0.15rem 0.35rem lightgray;
+}
+
+.beschrijving{
+    flex: 1;
+}
+main p{
+    color: #6b6b6b ;
+}
+
+
+footer{
+    padding-top: 1.8vh ;
+    display: flex;
+    background-color:#1f3a2e ;
+    height: 5vh;
+    color: #f3efe6;
+    
+    justify-content: center;
+}
+
+.knop{
+    display: inline-block;
+    background-color:#1f3a2e;
+    color: #f3efe6;
+    padding: 0.5rem 1rem;
+    
+    text-decoration: none;
+    border-radius: 0.25rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+header{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f3a2e ;
+    padding: 1rem 2rem;
+}
+nav ul{
+    display: flex;
+    gap: 0.5rem;
+    list-style-type: none;
+}
+
+nav a{
+    text-decoration: none;
+
+}
+
+.logo{
+
+    color: #e6b53c  ;
+    text-decoration: none;
+}
+
+li a{
+    color: white;
+    padding: 0.75rem 1rem;
+}
+
+.actief, li a:hover {
+    color: #e6b53c;
+    border-radius: 0.5rem;
+   
+}
+
