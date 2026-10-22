@@ -1,0 +1,67 @@
+/* stijl.css - labo 5, fotolijst (reset.css is linked before this file) */
+
+/* === tokens === */
+:root {
+
+}
+html{
+    background-color: black;
+    color: white;
+}
+
+/* === your rules === */
+.lijst{
+    width: 36rem;
+    margin: 4rem auto  ;
+    position: relative;
+    
+}
+
+img{
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    
+}
+figcaption{
+    text-align: center;
+    
+}
+
+.vlakje{
+    height: 6rem;
+    width: 6rem;
+}
+
+.roze{
+    position: absolute;
+    top: 5rem  ;
+    left: 5rem;
+    background-color: pink;
+    z-index: 2;
+}
+
+.groen{
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    background-color: green;
+    z-index: 1;
+}
+.rood{
+    position: absolute;
+    bottom: 2rem;
+    right: 2rem;
+    background-color: red;
+    z-index: 5;
+
+}
+
+.lime{
+     position: absolute;
+    bottom: 5rem  ;
+    right: 5rem;
+    background-color:   lime;
+    z-index: 4;
+
+}
