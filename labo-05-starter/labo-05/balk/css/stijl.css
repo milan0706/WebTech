@@ -6,3 +6,69 @@
 }
 
 /* === your rules === */
+html{
+    background-color: #f8f7f5 ;
+    color:  #1a1a1a;
+    scroll-padding-top: 3.5rem  ;
+}
+main{
+    margin: 0 auto;
+    max-width: 44rem; 
+    line-height: 1.6rem;
+}
+
+header{
+    display: flex;
+    height: 3.5rem;
+    justify-content: space-between;
+    background-color: #000000;
+    align-items: center;  
+    padding: 2rem;
+    position: sticky;
+    top: 0;
+}
+.logo{
+    color: white;
+    font-weight: bold;
+    font-size: 1.5rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+header a{
+    text-decoration: none;
+    color: #9a9a9a;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    flex: 1;
+    gap: 1rem;
+}
+.actief{
+    color: #ffffff;
+}
+section{ 
+    padding: 2rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.75rem; 
+    padding-bottom: 3rem;
+}
+h1{
+     font-family: Georgia, 'Times New Roman', Times, serif;
+     font-size: 2.5rem; ;
+
+}
+.inhoud{
+    padding-bottom: 3rem;
+}
+p{
+    padding-bottom: 2rem;
+}

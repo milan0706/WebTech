@@ -11,10 +11,12 @@ header {
     
 }
 
-ul{
+nav{
     display: flex;
     gap: 0.5rem;
     list-style-type: none;
+    flex: 1;
+    background-color: red;
 }
 
 a{
