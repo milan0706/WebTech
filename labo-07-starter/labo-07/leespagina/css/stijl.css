@@ -1,0 +1,43 @@
+/* stijl.css - labo 7, leespagina (reset.css is linked before this file) */
+
+/* === fonts: one @font-face per file in fonts/ (7.2) === */
+@font-face {
+    font-family: "Fraunces";
+    src: url(../fonts/fraunces-latin-wght-normal.woff2) format("woff2");
+}
+/* === tokens: type scale, spacing scale, colour roles (7.4, 7.5, 7.7) === */
+:root {
+    --color-surface:hsl(200 30% 97%);
+    --color-ink:hsl(205 40% 12%);
+    --muted: hsl(205 12% 40%);
+    --accent:hsl(200 70% 32%);
+    --line: hsl(200 20% 82%);
+    --color-overlay: rgb(0 0 0 / 0.55);
+    --fontheading: "Fraunces", georgia, serif;
+    --font-body: verdana, sans-serif;
+    --space-xs: 0.25rem;
+    --space-s: 0.5rem;
+    --space-m: 1rem;
+    --space-l: 2rem;
+    --space-xl: 4rem;
+    --text-s: 0.8rem;
+    --text-m: 1rem; 
+    --text-l: 1.25rem;
+    --text-xl: 1.563rem; 
+    --text-xxl: 1.953rem; 
+    --text-xxxl: 2.441rem;
+}
+
+/* === base === */
+
+/* === the article === */
+html{
+    background-color: var(--color-surface);
+}
+body{
+    font-family: var(--font-body)
+}
+
+h1,h2{
+    font-family: var(--fontheading);
+}

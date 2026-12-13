@@ -1,0 +1,55 @@
+/* stijl.css - labo 6, kleurvlakken (reset.css is linked before this file) */
+
+/* === tokens === */
+:root {
+
+}
+
+/* === base: narrow screens first === */
+
+/* === media queries: below the base rules === */
+main{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main div{
+    flex: 1;
+}
+main div:nth-child(1){
+    background-color: darkred;
+    
+}
+main div:nth-child(2){
+    background-color: green;
+    
+    
+}
+main div:nth-child(3){
+    background-color: yellow;
+   
+}
+main div:nth-child(4){
+    background-color: blue;
+    
+}
+
+@media (min-width:600px) {
+    main{
+        flex-direction: row;
+    
+    }
+    main div{
+        flex: 1 1 2rem;
+    }
+    
+}
+@media (min-width: 800px) {
+    main{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+
+    }
+    
+}

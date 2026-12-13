@@ -5,63 +5,49 @@
 
 }
 html{
-    background-color: black;
-    color: white;
+    background-color: #111111 ;
+    color: #f3efe6;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
-
-/* === your rules === */
 .lijst{
     width: 36rem;
-    margin: 4rem auto  ;
+    margin: 4rem auto;
+    text-align: center;
     position: relative;
     
 }
-
 img{
-    width: 100%;
-    aspect-ratio: 1;
+    aspect-ratio: 1/1;
     object-fit: cover;
-    
+    width: 100%;
 }
-figcaption{
-    text-align: center;
-    
-}
-
 .vlakje{
     height: 6rem;
     width: 6rem;
-}
-
-.roze{
     position: absolute;
-    top: 5rem  ;
-    left: 5rem;
-    background-color: pink;
-    z-index: 2;
 }
-
 .groen{
-    position: absolute;
     top: 2rem;
-    left: 2rem;
     background-color: green;
+    left: 2rem;
+}
+.roze{
+    top: 5rem;
+    background-color:pink;
+    left: 5rem;
     z-index: 1;
 }
-.rood{
-    position: absolute;
-    bottom: 2rem;
-    right: 2rem;
-    background-color: red;
-    z-index: 5;
-
-}
-
 .lime{
-     position: absolute;
-    bottom: 5rem  ;
-    right: 5rem;
-    background-color:   lime;
-    z-index: 4;
-
+    bottom: 6rem;
+    background-color:lime;
+    right: 6rem;
+}
+.rood{
+    bottom: 3rem;
+    background-color:red;
+    right: 3rem;
+    z-index: 1;
+}
+figcaption{
+    padding-top: 1rem
 }

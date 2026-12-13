@@ -1,0 +1,57 @@
+/* stijl.css - labo 8, rondje (reset.css is linked before this file) */
+
+/* === tokens: colours, one duration and one curve (8.1) === */
+:root {
+--papier: hsl(47 20% 92%);
+--geel: hsl(50 88% 61%);
+--oranje: hsl(27 67% 48%);
+--rood: hsl(8 72% 35%);
+--bordeaux: hsl(2 80% 25%);
+
+--duur: 8s;
+--curve: ease-in-out;
+}
+
+/* === the stage fills the window === */
+
+/* === the box and its animation (8.4) === */
+
+/* === keyframes: four stops, a place and a colour each === */
+
+/* === reduced motion (8.5) === */
+.piste {
+    background-color: var(--papier);
+    height: 100vh;
+    
+}
+
+.blok{
+    background-color: var(--geel);
+    height: 50vh;
+    width: 50vw;
+    animation-name: verplaats;
+    animation-duration: var(--duur);
+    animation-iteration-count: infinite;
+    animation-timing-function: var(--curve);
+    animation-direction: alternate ;
+    
+}
+@keyframes verplaats {
+    0%, 100%{
+        transform: translate(0,0);
+        background-color: var(--geel);
+    }
+    25%{
+        transform: translate(50vw, 0);
+        background-color: var(--oranje);
+    }
+    50%{
+        transform: translate(50vw, 50vh);
+        background-color: var(--rood);
+    }
+    75%{
+        transform: translate(0, 50vh);
+        background-color: var(--bordeaux);
+    }
+    
+}

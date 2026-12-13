@@ -1,0 +1,73 @@
+/* stijl.css - labo 6, affiche (reset.css is linked before this file) */
+
+/* === tokens === */
+:root {
+
+}
+
+/* === base: narrow screens first === */
+
+/* === media queries: below the base rules === */
+html{
+    background-color: #1d1d1b;
+}
+.affiche{
+    background-color: #2554ab;
+    color: #fff8ee;
+    max-width: 28rem;
+    padding: clamp(1.5rem, 6vw, 3rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: auto;
+    aspect-ratio: 3/4;
+    position: relative;
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: clamp(2rem, 8vw, 3.5rem);
+    
+}
+.ondertitel{
+    font-size: 0.875rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase ;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.sticker{
+    display: grid;
+    height: clamp(4rem, 14vw, 7rem);
+    width: clamp(4rem, 14vw, 7rem);
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.75rem;
+    position: absolute;
+}
+.prijs{
+    background-color: yellow;
+    color: black;
+    border-radius:50%; 
+    left: 3rem;
+    top: 3rem;
+    z-index: 1;
+}
+.datum{
+    background-color: white;
+     left: 1rem;
+    top: 1rem;
+}
+.uitverkocht{
+    background-color: red;
+    
+    border-radius:50%; 
+    right: 3rem;
+    bottom: 3rem;
+    z-index: 1;
+}
+.logo{
+    background-color: black;
+    right: 6rem;
+    bottom: 6rem;
+}

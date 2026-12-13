@@ -7,64 +7,50 @@
 
 /* === your rules === */
 .citaten{
-    padding: 1.5rem;
-    display: flex;
-    flex-wrap: wrap;
-    font-weight: bolder;
+
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     line-height: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
     gap: 1.5rem;
+    padding: 1.5rem;
+    
+}
+.citaat{
+    border-left: 0.5rem solid currentColor ;
+    padding: 0.5rem 1rem;
+    flex: 1 1 18rem;
+    display: flex;
+    flex-direction: column;
+}
+.citaat cite{
+    margin-top: auto;
+    font-style: normal;
+    font-size: 0.875rem
+    
 }
 
 .blauw{
-    color:#1e5bd8 ;
-    border-left: 0.5rem solid #1e5bd8;
-
+    color:  #1e5bd8;
 }
 .roze{
-    color: #e88bb4;
-    border-left: 0.5rem solid #e88bb4;
+    color:  pink;
 }
 .rood{
-    color: red;
-    border-left: 0.5rem solid red;
+    color:  red;
 }
-
 .oranje{
-    color: orange;
-    border-left: 0.5rem solid orange;
+    color:  orange;
 }
-
 .groen{
-    color: green;
-    border-left: 0.5rem solid green;
-    
+    color:  darkgreen;
 }
-
 .salie{
-    color: #8fb89a;
-    border-left: 0.5rem solid #8fb89a;
+    color:  green;
 }
 .paars{
-    color: purple;
-    border-left: 0.5rem solid purple;
+    color:  purple;
 }
 .grijs{
-    padding: 1rem;
-    color: grey;
-    border-left: 0.5rem solid grey;
-}
-
-
-.citaat{
-    flex: 1 1 18rem;
-    padding: 0.5rem 1rem;
-    
-}
-
-cite{
-    font-weight: normal;
-    font-style: normal;
-    font-size: 0.875rem;
-    
+    color:  grey;
 }

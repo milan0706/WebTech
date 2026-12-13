@@ -1,0 +1,67 @@
+/* stijl.css - labo 8, estafette (reset.css is linked before this file) */
+
+/* === tokens: colours, one duration, one curve and the time between two runners === */
+:root {
+--wit: hsl(0 0% 100%);
+--een: hsl(165 34% 47%);
+--twee: hsl(152 36% 57%);
+--drie: hsl(187 44% 62%);
+--vier: hsl(192 45% 77%);
+
+--duur: 2s;
+--curve: ease-in-out;
+--wissel: 250ms;
+
+
+}
+
+/* === four lanes that fill the window === */
+
+/* === the runners: one animation, there and back; each one starts a little later (8.4) === */
+
+/* === keyframes: only the way there === */
+
+/* === reduced motion (8.5) === */
+.baan{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.baan div{
+    height: 25svh;
+    width: 25svh;
+    animation-duration: var(--duur);
+    animation-name: beweeg;
+    animation-timing-function: var(--curve);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    
+   
+}
+.baan div:nth-child(1){
+    background-color: var(--een);
+    animation-delay: var(--wissel);
+}
+.baan div:nth-child(2){
+    background-color: var(--twee);
+    animation-delay: calc(var(--wissel)*2);
+    
+}
+.baan div:nth-child(3){
+    background-color: var(--drie);
+    animation-delay: calc(var(--wissel)*3);
+}
+.baan div:nth-child(4){
+    background-color: var(--vier);
+    animation-delay: calc(var(--wissel)*4);
+}
+@keyframes beweeg {
+    0%{
+        transform: translate(0,0);
+    }
+
+    100%{
+        transform: translateX(calc(100vw - 25svh) );
+    }
+    
+}

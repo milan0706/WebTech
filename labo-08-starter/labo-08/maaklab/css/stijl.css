@@ -1,0 +1,277 @@
+/* stijl.css - labo 8, maaklab (reset.css and fonts.css are linked before this file) */
+
+/* === tokens: colours, fonts, sizes, and one duration and one curve (8.1) === */
+:root {
+/* Kleuren */
+  --oppervlak: hsl(210 20% 97%);
+  --wit: hsl(0 0% 100%);
+  --inkt: hsl(215 30% 14%);
+  --gedempt: hsl(215 10% 42%);
+  --accent: hsl(215 70% 40%);
+  --accent-donker: hsl(215 70% 30%);
+  --lijn: hsl(210 15% 84%);
+
+  /* Typografie */
+  --lettertype: 'Atkinson Hyperlegible', sans-serif;
+  --regelhoogte-kop: 1.3;
+  --letterafstand: 0.08em;
+
+  /* Schaal (zowel voor tekstgroottes als voor padding/gap/margin) */
+  --xs: 0.25rem;
+  --s: 0.75rem;
+  --m: 1rem;
+  --l: 1.25rem;
+  --xl: 2rem;
+
+  /* Layout, randen & vorm */
+  --breedte-max: 80rem;
+  --kaart-min: 15rem;
+  --hoek: 0.5rem;
+  --rand: 1px solid var(--lijn);
+  --schaduw: 0 0.5rem 1.5rem rgb(0 0 0 / 0.15);
+
+  /* Animatie */
+  --duur: 200ms;
+  --curve: ease-out;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: var(--m) var(--l);
+    border-bottom: 1px solid black;
+    
+    font-weight: bold;
+}
+header p{
+    font-size: var(--l);
+    font-weight: bold;
+}
+nav ul{
+    display: flex;
+    gap: var(--m);
+
+    
+}
+nav li{
+    color: var(--inkt);
+    text-decoration: none;
+    padding: var(--xs) ;
+    list-style: none;
+}
+
+
+nav a {
+  position: relative;
+  color: var(--inkt);
+  font-weight: bold;
+  text-decoration: none;
+  padding-block: var(--xs);
+  transition: color var(--duur) var(--curve);
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--duur) var(--curve);
+}
+
+nav a:hover,
+nav a:focus {
+  color: var(--accent);
+}
+
+nav a:hover::after,
+nav a:focus::after {
+  transform: scaleX(1);
+}
+
+main{
+    max-width: 80rem;
+    align-items: center;
+    padding: var(--xl) var(--l);
+
+}
+h2{
+    font-size: var(--xl);
+    padding-bottom: var(--l);
+    border-bottom: 3rem 0.25rem solid var(--accent);
+}
+
+.kaarten{
+    display: grid;
+    gap: var(--l);
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.kaart{
+    min-width: 15rem;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: var(--rand);
+    padding: var(--m);
+    display: flex;
+    flex-direction:column;
+    gap: var(--s);
+}
+.datum{
+    font-size: var(--s);
+    color: var(--accent);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.08rem;
+}
+h3{
+    font-size: var(--l);
+    line-height: 1.3rem;
+    color: var(--gedempt);
+}
+
+.kaart:focus-within{
+    transform: translateY(-0.25rem);
+    box-shadow: var(--schaduw);
+}
+.knop{
+    margin-top: auto;
+    background-color: var(--accent);
+    font-weight: bold;
+    padding: var(--s) var(--l);
+    border-radius: var(--hoek);
+    text-decoration: none;
+    color: white;
+}
+.knop:hover,.knop:focus{
+    background-color: var(--accent-donker);
+}
+.knop:active{
+    transform: scale(0.97);
+}
+
+footer{
+    border-top: 2px solid black;
+    padding: var(--m) var(--l);
+    font-size: var(--s);
+    color: var(--gedempt);
+}
+
+/* === base === */
+
+/* === header: links with an underline that grows from the left (8.3, 8.6) === */
+
+/* === cards: transition on the base state (8.2), lift on hover and focus-within === */
+
+/* === hover only where hovering exists (6.9) === */
+
+
+/* === footer === */
+
+/* === reduced motion (8.5) === */
+/* === aanvulling & correcties === */
+
+/* Basis & typografie */
+body {
+  font-family: var(--lettertype);
+  background-color: var(--oppervlak);
+  color: var(--inkt);
+}
+
+/* Balk (header & navigatie) */
+header {
+  align-items: center;
+  border-bottom: 1px solid var(--lijn);
+}
+
+header > :first-child {
+  font-size: var(--l);
+  font-weight: bold;
+}
+
+nav li {
+  padding: 0;
+}
+
+nav a {
+  display: inline-block;
+}
+
+/* Inhoud & h2-streepje */
+main {
+  margin-inline: auto;
+}
+
+h2 {
+  padding-bottom: 0;
+  margin-bottom: var(--l);
+  border-bottom: none;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 0.25rem;
+  background-color: var(--accent);
+  margin-top: var(--s);
+}
+
+/* Kaartenraster & kaartonderdelen */
+.kaarten {
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+}
+
+.kaart {
+  min-width: 0;
+  background-color: var(--wit);
+  border: 1px solid var(--lijn);
+  border-radius: var(--hoek);
+  transition: transform var(--duur) var(--curve), box-shadow var(--duur) var(--curve);
+}
+
+.datum {
+  letter-spacing: 0.08em;
+}
+
+h3 {
+  line-height: 1.3;
+  color: var(--inkt);
+}
+
+.kaart p:not(.datum) {
+  color: var(--gedempt);
+}
+
+/* Knop onderaan de kaart */
+.knop {
+  align-self: flex-start;
+  color: var(--oppervlak);
+  transition: background-color var(--duur) var(--curve), transform var(--duur) var(--curve);
+}
+
+/* Hover alleen waar hover bestaat (6.9) */
+@media (hover: hover) {
+  .kaart:hover {
+    transform: translateY(-0.25rem);
+    box-shadow: var(--schaduw);
+  }
+}
+
+/* Voet */
+footer {
+  border-top: 1px solid var(--lijn);
+}
+
+/* Reduced motion (8.5) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

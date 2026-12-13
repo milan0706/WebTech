@@ -1,0 +1,53 @@
+/* stijl.css - labo 8, pijlen (reset.css is linked before this file) */
+
+/* === tokens: colours, the three shapes, one duration and one curve === */
+:root {
+--papier: hsl(47 20% 92%);
+--oranje:  hsl(28 78% 58%);
+--groen: hsl(113 62% 64%);
+--blauw: hsl(190 60% 65%);
+--duur: 6s;
+--curve: ease-in-out;
+--pijl-rechts: polygon(0 0, 60% 0, 100% 50%, 60% 100%, 0 100%, 40% 50%);
+--vierkant: polygon(0 0, 100% 0, 100% 50%, 100% 100%, 0 100%, 0 50%);
+--pijl-links: polygon(40% 0, 100% 0, 60% 50%, 100% 100%, 40% 100%, 0 50%);
+}
+
+/* === the grid in the middle of the window (4.7) === */
+body{
+    display: grid;
+    
+    place-items: center;
+    background-color: var(--papier);
+    min-height: 100vh;
+}
+.rooster{
+    display: grid;
+    grid-template-columns: 10rem 10rem 10rem;
+    grid-template-rows: 10rem 10rem 10rem;
+    gap: 3rem;
+    
+    
+}
+
+.rooster div{
+    height: 8rem;
+    animation-name: pijltjes;
+    animation-duration: var(--duur);
+    animation-timing-function: var(--curve);
+    animation-iteration-count: infinite;    
+}
+.rooster div:nth-child(even){
+    animation-delay: calc(var(--duur)/3);
+}
+/* === the tiles: a shape and a colour that change together (8.4, 8.6) === */
+
+/* === keyframes: three stops === */
+@keyframes pijltjes {
+0%, 100%{ clip-path: var(--pijl-rechts); background-color: var(--oranje);}
+33%{clip-path: var(--vierkant); background-color: var(--groen);}
+66%{clip-path: var(--pijl-links); background-color: var(--blauw);}
+}
+    
+
+/* === reduced motion (8.5) === */

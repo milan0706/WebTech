@@ -1,0 +1,121 @@
+/* stijl.css - labo 7, kaaien (reset.css is linked before this file) */
+
+/* === fonts === */
+
+/* === tokens === */
+
+
+/* === base === */
+
+/* === the hero: photo as background, text on a dark panel (7.10, F7.10) === */
+
+/* === main, aside with a corner decoration, footer with a repeating tile === */
+@font-face {
+    font-family: "Fraunces";
+    src: url(../fonts/fraunces-latin-wght-normal.woff2) format("woff2");
+}
+/* === tokens: type scale, spacing scale, colour roles (7.4, 7.5, 7.7) === */
+:root {
+    --color-surface:hsl(200 30% 97%);
+    --color-ink:hsl(205 40% 12%);
+    --muted: hsl(205 12% 40%);
+    --accent:hsl(200 70% 32%);
+    --line: hsl(200 20% 82%);
+    --color-overlay: rgb(0 0 0 / 0.55);
+    --fontheading: "Fraunces", georgia, serif;
+    --font-body: verdana, sans-serif;
+    --space-xs: 0.25rem;
+    --space-s: 0.5rem;
+    --space-m: 1rem;
+    --space-l: 2rem;
+    --space-xl: 4rem;
+    --text-s: 0.8rem;
+    --text-m: 1rem; 
+    --text-l: 1.25rem;
+    --text-xl: 1.563rem; 
+    --text-xxl: 1.953rem; 
+    --text-xxxl: 2.441rem;
+}
+
+/* === base === */
+
+/* === the article === */
+html{
+    background-color: var(--color-surface);
+}
+body{
+    font-family: var(--font-body)
+}
+
+h1,h2{
+    font-family: var(--fontheading);
+}
+
+.held{
+    min-height: 70svh;
+    padding: clamp(1rem, 5vw, 4rem);
+    background-image: url(../afbeeldingen/kaaien.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: grid;
+    align-items: end;
+}
+.paneel{
+    max-width: 36rem;
+    padding: var(--space-l);
+    color: white;
+    background-color: var(--color-overlay);
+}
+.bovenkop{
+    font-size: var(--text-s);
+    font-weight: bold;
+    text-transform: capitalize; 
+    letter-spacing: 0.12rem;
+    padding-bottom: var(--space-s);
+}
+.paneel h1{
+    font-size: clamp(2rem, 4vw + 1rem, 3.5rem,);
+    font-weight: bold;
+    line-height: 2.1rem;
+    padding-bottom: var(--space-m);
+}
+.lead{
+    font-size: var(--text-l);
+    padding-bottom: var(--space-l);
+}
+.knop{
+    background-color: var(--accent);
+    color: white;
+    font-weight: bold;
+    padding: var(--space-s) var(--space-l);
+    text-decoration: none;
+}
+.knop:hover,.knop:focus{
+    background-color: white;
+    color: var(--accent);
+}
+main{
+    max-width: 64rem;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-l);
+    margin: auto;
+    padding: 1rem;
+}
+.tekst h2{
+    color: var(--accent);
+}
+
+footer{
+    background-image: url(../afbeeldingen/golfjes.png);
+    
+   text-align: center;
+    padding-top: var(--space-xl);
+    padding-bottom: var(--space-xl);
+}
+footer p {
+    padding: var(--space-s) var(--space-m);
+    background-color: var(--color-surface);
+   display: inline-block;
+}
